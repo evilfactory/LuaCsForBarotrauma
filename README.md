@@ -1,3 +1,7 @@
+# This repository is now archived
+
+Development has been moved to the new plugin repo at https://github.com/Luatrauma/LuaCsForBarotraumaPlugin
+
 # LuaCsForBarotrauma 
 This is a Barotrauma modification that adds Lua and Cs modding support.
 
